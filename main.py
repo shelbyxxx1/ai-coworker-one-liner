@@ -1,3 +1,5 @@
+"""Write one funny AI-coworker line to entry.txt (94 chars, gate 1-120)."""
+
 import os
 
 LINE = (
